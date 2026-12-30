@@ -1,0 +1,99 @@
+[
+  {
+    "report_id": "R-101",
+    "reported_at": "2026-10-14T08:15:00Z",
+    "source_ref": "CYBER-CRIME-TEL-2026-1049",
+    "summary": "Victim received SMS claiming HDFC KYC suspended. Prompted to verify PAN on external portal and pay verification fee.",
+    "indicators": [
+      { "type": "phone", "value": "+91 90000 11111" },
+      { "type": "domain", "value": "secure-hdfc-kyc.com" },
+      { "type": "url", "value": "https://secure-hdfc-kyc.com/update-pan" },
+      { "type": "payment", "value": "hdfc.support@okhdfc" },
+      { "type": "domain", "value": "gmail.com" }
+    ]
+  },
+  {
+    "report_id": "R-102",
+    "reported_at": "2026-10-14T11:42:00Z",
+    "source_ref": "POLICE-PORTAL-FIR-88402",
+    "summary": "Executive impersonator called victim demanding immediate document verification to unfreeze debit card.",
+    "indicators": [
+      { "type": "phone", "value": "+919000011111" },
+      { "type": "url", "value": "https://secure-hdfc-kyc.com/update-pan/" }
+    ]
+  },
+  {
+    "report_id": "R-103",
+    "reported_at": "2026-10-14T17:20:00Z",
+    "source_ref": "BANK-FRAUD-REPORT-3301",
+    "summary": "WhatsApp message with APK link claiming netbanking update. Collected UPI payment for reactivation.",
+    "indicators": [
+      { "type": "phone", "value": "090000 11111" },
+      { "type": "domain", "value": "secure-hdfc-kyc.com" },
+      { "type": "url", "value": "https://secure-hdfc-kyc.com/download.apk" },
+      { "type": "payment", "value": "hdfc.support@okhdfc" }
+    ]
+  },
+  {
+    "report_id": "R-104",
+    "reported_at": "2026-10-15T02:05:00Z",
+    "source_ref": "CITIZEN-HELPLINE-4919",
+    "summary": "Automated robocall directing victim to transfer 50 INR security deposit to verify beneficiary UPI.",
+    "indicators": [
+      { "type": "phone", "value": "+91 90000 22222" },
+      { "type": "payment", "value": "hdfc.support@okhdfc" }
+    ]
+  },
+  {
+    "report_id": "R-201",
+    "reported_at": "2026-10-14T09:00:00Z",
+    "source_ref": "DISCOM-ALERT-5510",
+    "summary": "SMS warning: Electricity supply will be disconnected tonight at 9:30 PM due to pending bill payment. Contact officer immediately.",
+    "indicators": [
+      { "type": "phone", "value": "+91 80000 33333" },
+      { "type": "domain", "value": "ebill-quickpay.net" },
+      { "type": "payment", "value": "powerbill.pay@paytm" }
+    ]
+  },
+  {
+    "report_id": "R-202",
+    "reported_at": "2026-10-14T14:30:00Z",
+    "source_ref": "STATE-CONSUMER-TICKET-901",
+    "summary": "Victim received automated IVR call instructing to visit quick-bill portal to avoid blacklisting meter.",
+    "indicators": [
+      { "type": "phone", "value": "+91 80000 33333" },
+      { "type": "url", "value": "http://ebill-quickpay.net/portal/pay" }
+    ]
+  },
+  {
+    "report_id": "R-203",
+    "reported_at": "2026-10-14T19:15:00Z",
+    "source_ref": "CYBER-COMPLAINT-6102",
+    "summary": "Telegram bot claiming to be electricity department billing desk. Requested immediate token deposit.",
+    "indicators": [
+      { "type": "phone", "value": "+91 80000 44444" },
+      { "type": "domain", "value": "ebill-quickpay.net" },
+      { "type": "payment", "value": "powerbill.pay@paytm" }
+    ]
+  },
+  {
+    "report_id": "R-301",
+    "reported_at": "2026-10-13T10:00:00Z",
+    "source_ref": "HR-FRAUD-REPORT-112",
+    "summary": "Unsolicited work-from-home job offer offering daily payouts for liking YouTube videos. Requested registration fee.",
+    "indicators": [
+      { "type": "phone", "value": "+91 70000 55555" },
+      { "type": "domain", "value": "remote-careers-global.org" }
+    ]
+  },
+  {
+    "report_id": "R-302",
+    "reported_at": "2026-10-15T06:10:00Z",
+    "source_ref": "CUSTOMS-SCAM-TICKET-774",
+    "summary": "Courier parcel customs duty clearance fee demand via fake tracking landing page.",
+    "indicators": [
+      { "type": "phone", "value": "+91 70000 66666" },
+      { "type": "url", "value": "https://customs-clearance-track.info/fee" }
+    ]
+  }
+]
